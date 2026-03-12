@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Properti - Surya Agung Real Estate</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <style>
+      body {
+        background-color: #f8f9fa;
+      }
+      .navbar-custom {
+        background-color: #1f2937 !important;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      }
+      .navbar-custom .navbar-brand {
+        font-weight: 700;
+        color: #fff !important;
+        font-size: 1.5rem;
+      }
+      .navbar-custom .nav-link {
+        color: #d1d5db !important;
+        transition: all 0.3s ease;
+      }
+      .navbar-custom .nav-link:hover {
+        color: #fff !important;
+        background-color: rgba(31, 41, 55, 0.8);
+      }
+      .table-container {
+        background-color: white;
+        border-radius: 15px;
+        padding: 30px;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      }
+      .table-container h2 {
+        color: #1f2937;
+        border-bottom: 3px solid #16a34a;
+        padding-bottom: 15px;
+        margin-bottom: 25px;
+        font-weight: 700;
+      }
+      .table thead th {
+        background-color: #16a34a;
+        color: white;
+        font-weight: 600;
+        border: none;
+      }
+      .table tbody tr {
+        transition: all 0.2s ease;
+        border-bottom: 1px solid #e5e7eb;
+      }
+      .table tbody tr:hover {
+        background-color: #f0f9ff;
+        box-shadow: inset 0 0 5px rgba(22, 163, 74, 0.1);
+      }
+      .table tbody td {
+        vertical-align: middle;
+        padding: 12px;
+      }
+      .table img {
+        border-radius: 8px;
+        transition: transform 0.2s ease;
+      }
+      .table img:hover {
+        transform: scale(1.05);
+      }
+      .badge-available {
+        background-color: #10b981;
+        padding: 5px 10px;
+        border-radius: 5px;
+        color: white;
+        font-weight: 600;
+      }
+      .badge-rented {
+        background-color: #f59e0b;
+        padding: 5px 10px;
+        border-radius: 5px;
+        color: white;
+        font-weight: 600;
+      }
+      .badge-sold {
+        background-color: #ef4444;
+        padding: 5px 10px;
+        border-radius: 5px;
+        color: white;
+        font-weight: 600;
+      }
+      .price-tag {
+        color: #16a34a;
+        font-weight: 700;
+        font-size: 1.1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-md navbar-custom sticky-top">
+      <div class="container-fluid px-4">
+        <a class="navbar-brand" href="./index.html">
+          <i class="fas fa-building me-2"></i>Surya Agung Real Estate
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="./tabel.html">Lihat Property</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./Form.html">Pasang Iklan</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container my-5">
+      <div class="table-container">
+        <h2 class="text-center mb-4"><i class="fas fa-list me-2" style="color: #16a34a;"></i>Data Properti Tersedia</h2>
+        <div class="d-flex flex-wrap gap-2 mb-4">
+          <a href="#rumah-products" class="btn btn-outline-success btn-sm">Rumah</a>
+          <a href="#tanah-products" class="btn btn-outline-success btn-sm">Tanah</a>
+          <a href="#komersial-products" class="btn btn-outline-success btn-sm">Komersial</a>
+          <a href="#apartemen-products" class="btn btn-outline-success btn-sm">Apartemen</a>
+        </div>
+        <div class="table-responsive">
+          <table class="table">
+          <thead>
+            <tr>
+              <th>Nama Properti</th>
+              <th>Alamat Properti</th>
+              <th>Foto Properti</th>
+              <th>Luas Tanah (m<sup>2</sup>)</th>
+              <th>Luas Bangunan (m<sup>2</sup>)</th>
+              <th>Jumlah Kamar Tidur</th>
+              <th>Jumlah Kamar Mandi</th>
+              <th>Harga</th>
+              <th>Status</th>
+              <th>Deskripsi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="rumah-products">
+              <td>Villa Indah</td>
+              <td>Jl. Raya Indah No. 123</td>
+              <td>
+                <img
+                  src="https://www.jagatreview.com/wp-content/uploads/2014/03/bali-2.jpg"
+                  alt="Foto Villa"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>500</td>
+              <td>300</td>
+              <td>5</td>
+              <td>3</td>
+              <td><span class="price-tag">Rp 5.000.000.000</span></td>
+              <td><span class="badge-available">Available</span></td>
+              <td>Villa mewah dengan fasilitas lengkap</td>
+            </tr>
+            <tr id="apartemen-products">
+              <td>Apartemen Sunsets</td>
+              <td>Jl. MH Thamrin No. 456</td>
+              <td>
+                <img
+                  src="https://cdn0-production-images-kly.akamaized.net/jSK0XjcUAGj3bIzoIgwp0pI28Oc=/800x450/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/2885460/original/014604500_1566182903-IMG-20190819-WA0001.jpg"
+                  alt="Foto Apartemen"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>100</td>
+              <td>80</td>
+              <td>2</td>
+              <td>1</td>
+              <td><span class="price-tag">Rp 1.200.000.000</span></td>
+              <td><span class="badge-available">Available</span></td>
+              <td>
+                Apartemen strategis di pusat kota dan pemandangan yang memukau
+              </td>
+            </tr>
+            <tr>
+              <td>Rumah Subur</td>
+              <td>Jl. Puri Anjasmoro No. 789</td>
+              <td>
+                <img
+                  src="https://www.wadjakaryadunia.com/wp-content/uploads/2023/07/rumah-minimalis-2-lantai-_1_.webp"
+                  alt="Foto Rumah"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>200</td>
+              <td>150</td>
+              <td>4</td>
+              <td>2</td>
+              <td><span class="price-tag">Rp 2.500.000.000</span></td>
+              <td><span class="badge-rented">Rented</span></td>
+              <td>Rumah dengan lingkungan yang nyaman dan aman</td>
+            </tr>
+            <tr>
+              <td>Penthouse Elite</td>
+              <td>Jl. Sudirman No. 101</td>
+              <td>
+                <img
+                  src="https://cdn.tatlerasia.com/indonesiatatler/images/i/20190808111653-theestatemakatifb_resized_739x367.png"
+                  alt="Foto Penthouse"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>300</td>
+              <td>200</td>
+              <td>3</td>
+              <td>3</td>
+              <td><span class="price-tag">Rp 8.000.000.000</span></td>
+              <td><span class="badge-sold">Sold</span></td>
+              <td>Penthouse mewah dengan pemandangan kota yang spektakuler</td>
+            </tr>
+            <tr>
+              <td>Villa Tropis</td>
+              <td>Jl. Bypass Ngurah Rai No. 555</td>
+              <td>
+                <img
+                  src="https://i0.wp.com/www.emporioarchitect.com/img/gallery/10-desain-villa-tropis-terbaik-pilihan-emporio-architect-29081903343528622384-6.jpg"
+                  alt="Foto Villa Tropis"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>1000</td>
+              <td>600</td>
+              <td>6</td>
+              <td>4</td>
+              <td><span class="price-tag">Rp 12.000.000.000</span></td>
+              <td><span class="badge-available">Available</span></td>
+              <td>Villa dengan nuansa tropis di tepi pantai</td>
+            </tr>
+            <tr>
+              <td>Rumah Minimalis</td>
+              <td>Jl. Pemuda No. 212</td>
+              <td>
+                <img
+                  src="https://jendelaku.id/wp-content/uploads/2023/07/Rumah-Type-45-Minimalis-Sederhana-25.jpg"
+                  alt="Foto Rumah Minimalis"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>150</td>
+              <td>120</td>
+              <td>3</td>
+              <td>2</td>
+              <td><span class="price-tag">Rp 1.800.000.000</span></td>
+              <td><span class="badge-available">Available</span></td>
+              <td>Rumah dengan desain modern minimalis</td>
+            </tr>
+            <tr>
+              <td>Apartemen Nyaman</td>
+              <td>Jl. Gatot Subroto No. 303</td>
+              <td>
+                <img
+                  src="https://31sudirmansuites.com/wp-content/uploads/2019/11/FEATURED_10_20191115031104-814x534-1.jpg"
+                  alt="Foto Apartemen Nyaman"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>80</td>
+              <td>60</td>
+              <td>2</td>
+              <td>1</td>
+              <td><span class="price-tag">Rp 700.000.000</span></td>
+              <td><span class="badge-sold">Sold</span></td>
+              <td>Apartemen dengan fasilitas lengkap dan lokasi strategis</td>
+            </tr>
+            <tr>
+              <td>Rumah Asri</td>
+              <td>Jl. Cendrawasih No. 111</td>
+              <td>
+                <img
+                  src="https://cdn.idntimes.com/content-images/community/2022/03/pexels-max-vakhtbovych-7061662-97ae06e75a95eb7595641ab869500840-58b15cb47fd26cb598a17b7381b4890c_600x400.jpg"
+                  alt="Foto Rumah Asri"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>300</td>
+              <td>200</td>
+              <td>4</td>
+              <td>3</td>
+              <td><span class="price-tag">Rp 3.500.000.000</span></td>
+              <td><span class="badge-available">Available</span></td>
+              <td>Rumah dengan taman yang indah dan udara segar</td>
+            </tr>
+            <tr>
+              <td>Villa Eksklusif</td>
+              <td>Jl. Raya Kuta No. 999</td>
+              <td>
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKlfxhuryAsPA5p--wkcRQSo5v7v_IOeDiMw&usqp=CAU"
+                  alt="Foto Villa Eksklusif"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>800</td>
+              <td>500</td>
+              <td>7</td>
+              <td>5</td>
+              <td><span class="price-tag">Rp 15.000.000.000</span></td>
+              <td><span class="badge-available">Available</span></td>
+              <td>Villa mewah dengan kolam renang pribadi</td>
+            </tr>
+            <tr>
+              <td>Rumah Modern</td>
+              <td>Jl. Diponegoro No. 333</td>
+              <td>
+                <img
+                  src="https://nmd.co.id/wp-content/uploads/2021/08/20-Desain-Rumah-Minimasi-12.jpg"
+                  alt="Foto Rumah Modern"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>250</td>
+              <td>180</td>
+              <td>3</td>
+              <td>2</td>
+              <td><span class="price-tag">Rp 2.000.000.000</span></td>
+              <td><span class="badge-rented">Rented</span></td>
+              <td>Rumah dengan desain modern dan minimalis</td>
+            </tr>
+            <tr id="tanah-products">
+              <td>Tanah Kavling Strategis</td>
+              <td>Jl. Raya Cibubur No. 55</td>
+              <td>
+                <img
+                  src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1200&auto=format&fit=crop"
+                  alt="Foto Tanah"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>450</td>
+              <td>0</td>
+              <td>0</td>
+              <td>0</td>
+              <td><span class="price-tag">Rp 950.000.000</span></td>
+              <td><span class="badge-available">Available</span></td>
+              <td>Lahan siap bangun, akses jalan utama dan dekat fasilitas umum</td>
+            </tr>
+            <tr id="komersial-products">
+              <td>Ruko Prime Business</td>
+              <td>Jl. Ahmad Yani No. 88</td>
+              <td>
+                <img
+                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1200&auto=format&fit=crop"
+                  alt="Foto Ruko Komersial"
+                  style="max-width: 120px; height: auto;"
+                />
+              </td>
+              <td>120</td>
+              <td>240</td>
+              <td>3</td>
+              <td>2</td>
+              <td><span class="price-tag">Rp 3.250.000.000</span></td>
+              <td><span class="badge-available">Available</span></td>
+              <td>Properti komersial 2 lantai, cocok untuk kantor dan retail</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/js/all.min.js"></script>

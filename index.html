@@ -1,0 +1,675 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script src="../path/to/flowbite/dist/flowbite.min.js"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+</head>
+<script>import 'flowbite';</script>
+<body style="font-family: 'Mulish', sans-serif;" class="">
+  <div id="drawer-navigation" class="fixed top-0 left-0 z-40 w-64 h-screen p-4 overflow-y-auto transition-transform -translate-x-full bg-white dark:bg-gray-800" tabindex="-1" aria-labelledby="drawer-navigation-label">
+    <h5 id="drawer-navigation-label" class="text-base font-semibold text-gray-500 uppercase dark:text-gray-400">Menu</h5>
+    <button type="button" data-drawer-hide="drawer-navigation" aria-controls="drawer-navigation" class="text-gray-400 bg-transparent hover:bg-gray-200 hover:text-gray-900 rounded-lg text-sm p-1.5 absolute top-2.5 end-2.5 inline-flex items-center dark:hover:bg-gray-600 dark:hover:text-white" >
+        <svg aria-hidden="true" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+        <span class="sr-only">Close menu</span>
+    </button>
+  <div class="py-4 overflow-y-auto">
+      <ul class="space-y-2 font-medium">
+         <li>
+            <a href="#" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 group">
+               <svg class="w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400 group-hover:text-gray-900 dark:group-hover:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 22 21">
+                  <path d="M16.975 11H10V4.025a1 1 0 0 0-1.066-.998 8.5 8.5 0 1 0 9.039 9.039.999.999 0 0 0-1-1.066h.002Z"/>
+                  <path d="M12.5 0c-.157 0-.311.01-.565.027A1 1 0 0 0 11 1.02V10h8.975a1 1 0 0 0 1-.935c.013-.188.028-.374.028-.565A8.51 8.51 0 0 0 12.5 0Z"/>
+               </svg>
+               <span class="ms-3">Dashboard</span>
+            </a>
+         </li>
+         <li>
+            <a href="#" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 group">
+               <svg class="flex-shrink-0 w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400 group-hover:text-gray-900 dark:group-hover:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 18">
+                  <path d="M6.143 0H1.857A1.857 1.857 0 0 0 0 1.857v4.286C0 7.169.831 8 1.857 8h4.286A1.857 1.857 0 0 0 8 6.143V1.857A1.857 1.857 0 0 0 6.143 0Zm10 0h-4.286A1.857 1.857 0 0 0 10 1.857v4.286C10 7.169 10.831 8 11.857 8h4.286A1.857 1.857 0 0 0 18 6.143V1.857A1.857 1.857 0 0 0 16.143 0Zm-10 10H1.857A1.857 1.857 0 0 0 0 11.857v4.286C0 17.169.831 18 1.857 18h4.286A1.857 1.857 0 0 0 8 16.143v-4.286A1.857 1.857 0 0 0 6.143 10Zm10 0h-4.286A1.857 1.857 0 0 0 10 11.857v4.286c0 1.026.831 1.857 1.857 1.857h4.286A1.857 1.857 0 0 0 18 16.143v-4.286A1.857 1.857 0 0 0 16.143 10Z"/>
+               </svg>
+               <span class="flex-1 ms-3 whitespace-nowrap">Kanban</span>
+               <span class="inline-flex items-center justify-center px-2 ms-3 text-sm font-medium text-gray-800 bg-gray-100 rounded-full dark:bg-gray-700 dark:text-gray-300">Pro</span>
+            </a>
+         </li>
+         <li>
+            <a href="#" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 group">
+               <svg class="flex-shrink-0 w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400 group-hover:text-gray-900 dark:group-hover:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="m17.418 3.623-.018-.008a6.713 6.713 0 0 0-2.4-.569V2h1a1 1 0 1 0 0-2h-2a1 1 0 0 0-1 1v2H9.89A6.977 6.977 0 0 1 12 8v5h-2V8A5 5 0 1 0 0 8v6a1 1 0 0 0 1 1h8v4a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-4h6a1 1 0 0 0 1-1V8a5 5 0 0 0-2.582-4.377ZM6 12H4a1 1 0 0 1 0-2h2a1 1 0 0 1 0 2Z"/>
+               </svg>
+               <span class="flex-1 ms-3 whitespace-nowrap">Inbox</span>
+               <span class="inline-flex items-center justify-center w-3 h-3 p-3 ms-3 text-sm font-medium text-blue-800 bg-blue-100 rounded-full dark:bg-blue-900 dark:text-blue-300">3</span>
+            </a>
+         </li>
+         <li>
+            <a href="#" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 group">
+               <svg class="flex-shrink-0 w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400 group-hover:text-gray-900 dark:group-hover:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 18">
+                  <path d="M14 2a3.963 3.963 0 0 0-1.4.267 6.439 6.439 0 0 1-1.331 6.638A4 4 0 1 0 14 2Zm1 9h-1.264A6.957 6.957 0 0 1 15 15v2a2.97 2.97 0 0 1-.184 1H19a1 1 0 0 0 1-1v-1a5.006 5.006 0 0 0-5-5ZM6.5 9a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9ZM8 10H5a5.006 5.006 0 0 0-5 5v2a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-2a5.006 5.006 0 0 0-5-5Z"/>
+               </svg>
+               <span class="flex-1 ms-3 whitespace-nowrap">Users</span>
+            </a>
+         </li>
+         <li>
+            <a href="#" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 group">
+               <svg class="flex-shrink-0 w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400 group-hover:text-gray-900 dark:group-hover:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 20">
+                  <path d="M17 5.923A1 1 0 0 0 16 5h-3V4a4 4 0 1 0-8 0v1H2a1 1 0 0 0-1 .923L.086 17.846A2 2 0 0 0 2.08 20h13.84a2 2 0 0 0 1.994-2.153L17 5.923ZM7 9a1 1 0 0 1-2 0V7h2v2Zm0-5a2 2 0 1 1 4 0v1H7V4Zm6 5a1 1 0 1 1-2 0V7h2v2Z"/>
+               </svg>
+               <span class="flex-1 ms-3 whitespace-nowrap">Products</span>
+            </a>
+         </li>
+         <li>
+            <a href="#" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 group">
+               <svg class="flex-shrink-0 w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400 group-hover:text-gray-900 dark:group-hover:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 16">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 8h11m0 0L8 4m4 4-4 4m4-11h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-3"/>
+               </svg>
+               <span class="flex-1 ms-3 whitespace-nowrap">Sign In</span>
+            </a>
+         </li>
+         <li>
+            <a href="#" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700 group">
+               <svg class="flex-shrink-0 w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400 group-hover:text-gray-900 dark:group-hover:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M5 5V.13a2.96 2.96 0 0 0-1.293.749L.879 3.707A2.96 2.96 0 0 0 .13 5H5Z"/>
+                  <path d="M6.737 11.061a2.961 2.961 0 0 1 .81-1.515l6.117-6.116A4.839 4.839 0 0 1 16 2.141V2a1.97 1.97 0 0 0-1.933-2H7v5a2 2 0 0 1-2 2H0v11a1.969 1.969 0 0 0 1.933 2h12.134A1.97 1.97 0 0 0 16 18v-3.093l-1.546 1.546c-.413.413-.94.695-1.513.81l-3.4.679a2.947 2.947 0 0 1-1.85-.227 2.96 2.96 0 0 1-1.635-3.257l.681-3.397Z"/>
+                  <path d="M8.961 16a.93.93 0 0 0 .189-.019l3.4-.679a.961.961 0 0 0 .49-.263l6.118-6.117a2.884 2.884 0 0 0-4.079-4.078l-6.117 6.117a.96.96 0 0 0-.263.491l-.679 3.4A.961.961 0 0 0 8.961 16Zm7.477-9.8a.958.958 0 0 1 .68-.281.961.961 0 0 1 .682 1.644l-.315.315-1.36-1.36.313-.318Zm-5.911 5.911 4.236-4.236 1.359 1.359-4.236 4.237-1.7.339.341-1.699Z"/>
+               </svg>
+               <span class="flex-1 ms-3 whitespace-nowrap">Sign Up</span>
+            </a>
+         </li>
+      </ul>
+   </div>
+</div>
+  <nav class="bg-gray-900">
+    <div class="px-10 w-full border-b-2 border-">
+      <div class="flex h-16 items-center justify-between">
+          <div class="flex-shrink-0">
+            <img class="h-20 w-20" src="/public/LogoSA-removebg-preview.png" alt="CariProperti">
+          </div>
+          <div class="hidden md:block">
+            <div class="ml-10 flex items-baseline space-x-4">
+              <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-gray-700 hover:text-white" -->
+          
+              <a href="./index.html" class="text-gray-300 hover:bg-gray-700 hover:text-white rounded-md px-3 py-2 text-sm font-medium">
+                Home
+              </a>
+              <a href="#search" class="text-gray-300 hover:bg-gray-700 hover:text-white rounded-md px-3 py-2 text-sm font-medium">
+                Search</a>
+              <a href="#jelajah" class="text-gray-300 hover:bg-gray-700 hover:text-white rounded-md px-3 py-2 text-sm font-medium">Jelajah</a>
+              <a href="#testi" class="text-gray-300 hover:bg-gray-700 hover:text-white rounded-md px-3 py-2 text-sm font-medium">Testimonial</a>
+            </div>
+          </div>
+          
+        <div class="hidden md:block">
+          <div class="ml-4 flex items-center md:ml-6">
+            <button type="button" class="relative rounded-full bg-black p-1 text-gray-400 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800">
+              <span class="absolute -inset-1.5"></span>
+              <span class="sr-only">View notifications</span>
+              <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" />
+              </svg>
+            </button>
+
+            <!-- ... other parts of your HTML above ... -->
+            <div class="hidden md:block">
+              <div class="ml-4 flex items-center md:ml-6 space-x-4">
+                <!-- Removed the notification bell and profile dropdown elements -->
+            
+                <a href="./tabel.html" class="text-white hover:bg-green-700 hover:text-white rounded-md px-3 py-2 text-sm font-medium">
+                  Lihat Property
+                </a>
+                
+        
+                <!-- "Pasang Iklan" button -->
+                <a href="./Form.html"  class="bg-green-600 text-white hover:bg-green-700 focus:ring-4 focus:ring-green-300 font-medium rounded-md text-sm px-5 py-2.5 text-center">
+                  Pasang Iklan
+                </a>
+              </div>
+            </div>
+
+          <!-- ... other parts of your HTML below ... -->
+          </div>
+        </div>
+        <div class="-mr-2 flex md:hidden">
+          <!-- Mobile menu button -->
+          <button type="button" class="relative inline-flex items-center justify-center rounded-md bg-black p-2 text-gray-400 hover:bg-gray-700 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800" aria-controls="mobile-menu" aria-expanded="false">
+            <span class="absolute -inset-0.5"></span>
+            <span class="sr-only">Open main menu</span>
+            <!-- Menu open: "hidden", Menu closed: "block" -->
+            <svg class="block h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+            </svg>
+            <!-- Menu open: "block", Menu closed: "hidden" -->
+            <svg class="hidden h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile menu, show/hide based on menu state. -->
+    <div class="md:hidden" id="mobile-menu">
+      <div class="space-y-1 px-2 pb-3 pt-2 sm:px-3">
+        <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-gray-700 hover:text-white" -->
+        <a href="#" class="relative group bg-gray-900 text-white block rounded-md px-3 py-2 text-base font-medium" aria-current="page">
+         
+          Home</a>
+        <a href="#search" class="text-gray-300 hover:bg-gray-700 hover:text-white block rounded-md px-3 py-2 text-base font-medium">Search</a>
+        <a href="#jelajah" class="text-gray-300 hover:bg-gray-700 hover:text-white block rounded-md px-3 py-2 text-base font-medium">Jelajah</a>
+        <a href="#testi" class="text-gray-300 hover:bg-gray-700 hover:text-white block rounded-md px-3 py-2 text-base font-medium">Testimonial</a>
+        
+      <div class="border-t border-gray-700 pb-3 pt-4">
+        <div class="flex items-center px-5">
+          <div class="flex-shrink-0">
+            <img class="h-10 w-10 rounded-full" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80" alt="">
+          </div>
+          <div class="ml-3">
+            <div class="text-base font-medium leading-none text-white">Tom Cook</div>
+            <div class="text-sm font-medium leading-none text-gray-400">tom@example.com</div>
+          </div>
+          <button type="button" class="relative ml-auto flex-shrink-0 rounded-full bg-black p-1 text-gray-400 hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-gray-800">
+            <span class="absolute -inset-1.5"></span>
+            <span class="sr-only">View notifications</span>
+            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" />
+            </svg>
+          </button>
+        </div>
+        <div class="mt-3 space-y-1 px-2">
+          <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-400 hover:bg-gray-700 hover:text-white">Your Profile</a>
+          <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-400 hover:bg-gray-700 hover:text-white">Settings</a>
+          <a href="#" class="block rounded-md px-3 py-2 text-base font-medium text-gray-400 hover:bg-gray-700 hover:text-white">Sign out</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<div class="min-h-full">
+
+
+<div class="content flex justify-between min-h-[90vh] bg-green-700">
+  <div class="hero-background w-[60%] flex items-center justify-center text-white">
+      <div class="text-center p-4 w-fit flex items-center justify-center flex-col">
+          <h1 class="text-5xl font-bold mb-4 w-fit">SURYA AGUNG 
+            REAL ESTATE</h1>
+          <p class="mb-8 w-[100%]">Didirikan pada tahun 2020, Surya Agung Real Estate telah berkembang menjadi salah satu pengembang properti terkemuka di Indonesia, dengan fokus pada penciptaan ruang hidup yang harmonis dan berkelanjutan. Kami percaya bahwa setiap proyek adalah cerminan dari visi kami untuk mengintegrasikan kenyamanan modern dengan nilai-nilai lingkungan, menciptakan komunitas yang tidak hanya indah dari segi estetika tetapi juga ramah lingkungan dan inklusif.</p>
+          <div class="text-center w-fit">
+            <button class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800" type="button" data-drawer-target="drawer-navigation" data-drawer-show="drawer-navigation" aria-controls="drawer-navigation">
+            Show navigation
+            </button>
+         </div>
+      </div>
+  </div>
+  <div class="flex h-[100vh] flex-col justify-end">
+    <img class="h-[100%] object-cover" src="/Assets/Hero Image.png"  alt="">
+  </div>
+</div>
+</html>
+  
+    </header>
+    <section class="w-full h-[100vh] relative flex items-center justify-center">
+      <div id="search" class="h-[25rem] z-[10] w-[50rem] flex items-center justify-center flex-col rounded-2xl bg-[rgba(0,0,0,0.3)] backdrop-blur-sm">
+        <h1 class="text-3xl font-semibold text-white">Teman mencari propertimu.</h1>  
+        <div class="w-[90%] mt-10">
+          
+<form class="w-full">
+  <div class="flex w-full "  >
+      <label for="search-dropdown" class="mb-2 text-sm font-medium text-gray-900 sr-only">Your Email</label>
+      <button id="dropdown-button" data-dropdown-toggle="dropdown" class="flex-shrink-0 z-10 inline-flex items-center py-5 px-4 text-sm font-medium text-center text-gray-900 bg-gray-100 border border-gray-300 rounded-bl-lg hover:bg-gray-200 focus:ring-4 focus:outline-none focus:ring-gray-100  type="button">All categories <svg class="w-2.5 h-2.5 ms-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 4 4 4-4"/>
+</svg></button>
+      <div id="dropdown" class="z-10 hidden bg-white divide-y divide-gray-100 rounded-lg shadow w-44 dark:bg-gray-700">
+          <ul class="py-2 text-sm text-gray-700 dark:text-gray-200" aria-labelledby="dropdown-button">
+          <li>
+              <button type="button" class="inline-flex w-full px-4 py-2 hover:bg-gray-100 ">
+          </li>
+          <li>
+              <button type="button" class="inline-flex w-full px-4 py-2 hover:bg-gray-100 ">
+          </li>
+          <li>
+              <button type="button" class="inline-flex w-full px-4 py-2 hover:bg-gray-100 ">
+          </li>
+          <li>
+              <button type="button" class="inline-flex w-full px-4 py-2 hover:bg-gray-100 ">
+          </ul>
+      </div>
+      <div class="relative w-full">
+          <input type="search" id="search-dropdown" class="block p-5 w-full z-20 text-sm text-gray-900 bg-gray-50 rounded-e-lg border-s-gray-50 border-s-2 border border-gray-300 focus:ring-green-500 focus:border-green-500     " placeholder="Search..." required />
+          <button type="submit" class="absolute top-0 end-0 p-5 text-sm font-medium h-full text-white bg-green-700 rounded-e-lg border border-green-700 hover:bg-green-800 focus:ring-4 focus:outline-none focus:ring-green-300  " >
+              <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
+                  <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"/>
+              </svg>
+              <span class="sr-only">Search</span>
+          </button>
+      </div>
+  </div>
+</form>
+
+        </div>
+      </div>
+      <img src="./public/BackgroundHeader2.jpg" class="absolute z-[-1] top-0 left-0 w-full object-cover h-full" alt="">
+    </header>
+    <main>
+      <div class="mx-auto max-w-7xl py-6 sm:px-6 lg:px-8">
+        <!-- Your content -->
+      </div>
+    </main>
+  </div>
+  
+  <div id="jelajah" class="bg-white">
+    <!-- Content goes here -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-xl font-semibold py-5">Jelajahi Properti | Properti Di Dekat Anda</div>
+      <div class="flex gap-6 border-b-2 border-green-600 mb-4">
+        <a href="./tabel.html#rumah-products" class="text-green-600 pb-2 border-b-2 border-green-600">Rumah</a>
+        <a href="./tabel.html#tanah-products" class="hover:text-green-600 pb-2">Tanah</a>
+        <a href="./tabel.html#komersial-products" class="hover:text-green-600 pb-2">Komersial</a>
+        <a href="./tabel.html#apartemen-products" class="hover:text-green-600 pb-2">Apartment</a>
+      </div>
+      <div class="flex gap-6 mb-4">
+        <button class="bg-green-600 text-white rounded-full px-4 py-1">Populer</button>
+        <button class="hover:bg-gray-100 rounded-full px-4 py-1">Jenis</button>
+        <button class="hover:bg-gray-100 rounded-full px-4 py-1">Lokasi</button>
+        <button class="hover:bg-gray-100 rounded-full px-4 py-1">Luas Area</button>
+        <button class="hover:bg-gray-100 rounded-full px-4 py-1">Harga</button>
+      </div>
+      <div class="grid grid-cols-6 gap-4">
+        <div class="col-span-1 flex justify-center items-center">
+          <div class="text-center p-4 border rounded-lg hover:shadow-lg transition">
+            Rumah Murah
+          </div>
+        </div>
+        <div class="col-span-1 flex justify-center items-center">
+          <div class="text-center p-4 border rounded-lg hover:shadow-lg transition">
+            Rumah Subsidi
+          </div>
+        </div>
+        <div class="col-span-1 flex justify-center items-center">
+          <div class="text-center p-4 border rounded-lg hover:shadow-lg transition">
+            Rumah Dijual
+          </div>
+        </div>
+        <div class="col-span-1 flex justify-center items-center">
+          <div class="text-center p-4 border rounded-lg hover:shadow-lg transition">
+            Rumah DP 0%
+          </div>
+        </div>
+        <div class="col-span-1 flex justify-center items-center">
+          <div class="text-center p-4 border rounded-lg hover:shadow-lg transition">
+            Rumah Mewah
+          </div>
+        </div>
+        <div class="col-span-1 flex justify-center items-center">
+          <div class="text-center p-4 border rounded-lg hover:shadow-lg transition">
+            Rumah Baru
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-white py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center mb-4">
+        <h2 class="text-2xl font-semibold">Proyek Pilihan</h2>
+        <a href="#" class="text-green-600 hover:underline">Lihat 336 Proyek Baru</a>
+      </div>
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden pb-10">
+        <div class="sm:flex">
+          <div class="sm:w-[40%]">
+            <img class="w-[100%] rounded-lg h-[100%] object-cover" src="public/rumah1.jpg" alt="Property Image">
+          </div>
+          <div class="sm:w-full p-4">
+            <div class="flex items-center mb-2">
+              <span class="bg-yellow-400 text-yellow-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded dark:bg-yellow-200 dark:text-yellow-900">PROYEK BARU</span>
+              <span class="text-sm text-gray-500">Oleh Atalla Projects</span>
+            </div>
+            <h3 class="text-xl font-bold">SURYA AGUNG RESIDENCE</h3>
+            <p class="text-gray-600 mt-2">
+              <span class="block"><strong>Bogor</strong></span>
+              <span class="block">Tipe Properti Residensial</span>
+              <span class="block">Luas Unit 29 - 55 m²</span>
+              <span class="block">Kamar Tidur 2 - 3</span>
+              <span class="block">Mulai Dari Rp248.400.000</span>
+            </p>
+            <div class="mt-4">
+              <a href="#" class="text-green-600 hover:underline">Lihat Info</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carousel Section -->
+  <div class="bg-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center mb-8">
+        <h2 class="text-2xl font-semibold text-gray-900">Properti Terbaru</h2>
+        <div class="flex gap-2">
+          <button id="carousel-left" class="bg-green-600 hover:bg-green-700 text-white p-2 rounded-full transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+            </svg>
+          </button>
+          <button id="carousel-right" class="bg-green-600 hover:bg-green-700 text-white p-2 rounded-full transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      
+      <!-- Carousel Container -->
+      <div class="overflow-hidden rounded-lg">
+        <div id="carousel-container" class="flex gap-6 overflow-x-auto scroll-smooth pb-4" style="scroll-behavior: smooth;">
+          <!-- Property Card 1 -->
+          <div class="flex-shrink-0 w-96 bg-white shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition">
+            <div class="relative">
+              <img class="w-full h-64 object-cover" src="public/rumah3.jpg" alt="Virginia Park Makassar">
+              <div class="absolute top-3 left-3 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Terbaru</div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-semibold text-gray-900 mb-1">Virginia Park Makassar</h3>
+              <p class="text-gray-600 text-sm mb-3">KSO Mitra Kencana</p>
+              <div class="space-y-2 mb-4">
+                <p class="text-gray-700"><strong>Lokasi:</strong> Biringkanaya, Makassar</p>
+                <p class="text-gray-700"><strong>Tipe:</strong> Rumah</p>
+                <p class="text-gray-700"><strong>Kamar:</strong> 2 | <strong>Luas:</strong> 37m²</p>
+              </div>
+              <p class="text-xl font-bold text-green-600 mb-4">Rp 531.735.945</p>
+              <a href="./tabel.html" class="block w-full bg-green-600 text-white text-center py-2 rounded-lg hover:bg-green-700 transition font-semibold">Lihat Detail</a>
+            </div>
+          </div>
+
+          <!-- Property Card 2 -->
+          <div class="flex-shrink-0 w-96 bg-white shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition">
+            <div class="relative">
+              <img class="w-full h-64 object-cover" src="public/rumah2.jpg" alt="Mata Raya">
+              <div class="absolute top-3 left-3 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Terbaru</div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-semibold text-gray-900 mb-1">Mata Raya Tipe 34</h3>
+              <p class="text-gray-600 text-sm mb-3">PT. Plengkung Gading Asri</p>
+              <div class="space-y-2 mb-4">
+                <p class="text-gray-700"><strong>Lokasi:</strong> Kramatwatu, Serang</p>
+                <p class="text-gray-700"><strong>Tipe:</strong> Rumah</p>
+                <p class="text-gray-700"><strong>Kamar:</strong> 2 | <strong>Luas:</strong> 34m²</p>
+              </div>
+              <p class="text-xl font-bold text-green-600 mb-4">Rp 294.000.000</p>
+              <a href="./tabel.html" class="block w-full bg-green-600 text-white text-center py-2 rounded-lg hover:bg-green-700 transition font-semibold">Lihat Detail</a>
+            </div>
+          </div>
+
+          <!-- Property Card 3 -->
+          <div class="flex-shrink-0 w-96 bg-white shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition">
+            <div class="relative">
+              <img class="w-full h-64 object-cover" src="public/rumah1.jpg" alt="SURYA AGUNG RESIDENCE">
+              <div class="absolute top-3 left-3 bg-yellow-500 text-white px-3 py-1 rounded-full text-sm font-semibold">Promo</div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-semibold text-gray-900 mb-1">SURYA AGUNG RESIDENCE</h3>
+              <p class="text-gray-600 text-sm mb-3">Atalla Projects</p>
+              <div class="space-y-2 mb-4">
+                <p class="text-gray-700"><strong>Lokasi:</strong> Bogor</p>
+                <p class="text-gray-700"><strong>Tipe:</strong> Residensial</p>
+                <p class="text-gray-700"><strong>Kamar:</strong> 2-3 | <strong>Luas:</strong> 29-55m²</p>
+              </div>
+              <p class="text-xl font-bold text-green-600 mb-4">Rp 248.400.000</p>
+              <a href="./tabel.html" class="block w-full bg-green-600 text-white text-center py-2 rounded-lg hover:bg-green-700 transition font-semibold">Lihat Detail</a>
+            </div>
+          </div>
+
+          <!-- Property Card 4 -->
+          <div class="flex-shrink-0 w-96 bg-white shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition">
+            <div class="relative">
+              <img class="w-full h-64 object-cover" src="https://www.jagatreview.com/wp-content/uploads/2014/03/bali-2.jpg" alt="Villa Indah">
+              <div class="absolute top-3 left-3 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Premium</div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-semibold text-gray-900 mb-1">Villa Indah</h3>
+              <p class="text-gray-600 text-sm mb-3">Developer Terpercaya</p>
+              <div class="space-y-2 mb-4">
+                <p class="text-gray-700"><strong>Lokasi:</strong> Jl. Raya Indah No. 123</p>
+                <p class="text-gray-700"><strong>Tipe:</strong> Villa</p>
+                <p class="text-gray-700"><strong>Kamar:</strong> 5 | <strong>Luas:</strong> 300m²</p>
+              </div>
+              <p class="text-xl font-bold text-green-600 mb-4">Rp 5.000.000.000</p>
+              <a href="./tabel.html" class="block w-full bg-green-600 text-white text-center py-2 rounded-lg hover:bg-green-700 transition font-semibold">Lihat Detail</a>
+            </div>
+          </div>
+
+          <!-- Property Card 5 -->
+          <div class="flex-shrink-0 w-96 bg-white shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition">
+            <div class="relative">
+              <img class="w-full h-64 object-cover" src="https://cdn0-production-images-kly.akamaized.net/jSK0XjcUAGj3bIzoIgwp0pI28Oc=/800x450/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/2885460/original/014604500_1566182903-IMG-20190819-WA0001.jpg" alt="Apartemen Sunsets">
+              <div class="absolute top-3 left-3 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Apartemen</div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-semibold text-gray-900 mb-1">Apartemen Sunsets</h3>
+              <p class="text-gray-600 text-sm mb-3">Developer Terkemuka</p>
+              <div class="space-y-2 mb-4">
+                <p class="text-gray-700"><strong>Lokasi:</strong> Jl. MH Thamrin No. 456</p>
+                <p class="text-gray-700"><strong>Tipe:</strong> Apartemen</p>
+                <p class="text-gray-700"><strong>Kamar:</strong> 2 | <strong>Luas:</strong> 80m²</p>
+              </div>
+              <p class="text-xl font-bold text-green-600 mb-4">Rp 1.200.000.000</p>
+              <a href="./tabel.html" class="block w-full bg-green-600 text-white text-center py-2 rounded-lg hover:bg-green-700 transition font-semibold">Lihat Detail</a>
+            </div>
+          </div>
+
+          <!-- Property Card 6 - Tambahan untuk scroll kanan -->
+          <div class="flex-shrink-0 w-96 bg-white shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition">
+            <div class="relative">
+              <img class="w-full h-64 object-cover" src="https://www.wadjakaryadunia.com/wp-content/uploads/2023/07/rumah-minimalis-2-lantai-_1_.webp" alt="Rumah Subur">
+              <div class="absolute top-3 left-3 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Terbaru</div>
+            </div>
+            <div class="p-5">
+              <h3 class="text-lg font-semibold text-gray-900 mb-1">Rumah Subur</h3>
+              <p class="text-gray-600 text-sm mb-3">Developer Properti</p>
+              <div class="space-y-2 mb-4">
+                <p class="text-gray-700"><strong>Lokasi:</strong> Jl. Puri Anjasmoro No. 789</p>
+                <p class="text-gray-700"><strong>Tipe:</strong> Rumah</p>
+                <p class="text-gray-700"><strong>Kamar:</strong> 4 | <strong>Luas:</strong> 150m²</p>
+              </div>
+              <p class="text-xl font-bold text-green-600 mb-4">Rp 2.500.000.000</p>
+              <a href="./tabel.html" class="block w-full bg-green-600 text-white text-center py-2 rounded-lg hover:bg-green-700 transition font-semibold">Lihat Detail</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const carouselContainer = document.getElementById('carousel-container');
+    const carouselLeft = document.getElementById('carousel-left');
+    const carouselRight = document.getElementById('carousel-right');
+    
+    carouselLeft.addEventListener('click', () => {
+      carouselContainer.scrollBy({
+        left: -400,
+        behavior: 'smooth'
+      });
+    });
+    
+    carouselRight.addEventListener('click', () => {
+      carouselContainer.scrollBy({
+        left: 400,
+        behavior: 'smooth'
+      });
+    });
+  </script>
+  
+  <div class="bg-gray-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+  
+        <div class="space-y-2">
+          <h5 class="font-semibold">Area Jabodetabek</h5>
+          <ul class="list-none">
+            <li><a href="#" class="text-gray-600 hover:text-gray-800">Rumah Dijual di Jakarta Timur</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-gray-800">Rumah Dijual di Jakarta Utara</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-gray-800">Rumah Dijual di Jakarta Barat</a></li>
+            <!-- More links here -->
+            <li><a href="#" class="text-green-600 hover:text-green-700">Lihat Semua</a></li>
+          </ul>
+        </div>
+  
+        <!-- Repeat for other columns of links -->
+        <div class="space-y-2">
+          <h5 class="font-semibold">Area Pulau Jawa</h5>
+          <ul class="list-none">
+            <li><a href="#" class="text-gray-600 hover:text-gray-800">Rumah Dijual di Jawa Timur</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-gray-800">Rumah Dijual di Jawa Tengah</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-gray-800">Rumah Dijual di Jawa Barat</a></li>
+            <!-- More links here -->
+            <li><a href="#" class="text-green-600 hover:text-green-700">Lihat Semua</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2">
+          <h5 class="font-semibold">Area Luar Pulau Jawa</h5>
+          <ul class="list-none">
+            <li><a href="#" class="text-gray-600 hover:text-gray-800">Rumah Dijual di Aceh</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-gray-800">Rumah Dijual di Kalimantan</a></li>
+            <li><a href="#" class="text-gray-600 hover:text-gray-800">Rumah Dijual di Sumatra</a></li>
+            <!-- More links here -->
+            <li><a href="#" class="text-green-600 hover:text-green-700">Lihat Semua</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  
+  <div class="container mx-auto px-4">
+    <div class="text-center my-8">
+      <h2 class="text-3xl font-semibold">Kenapa harus beli di Surya Agung?</h2>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+      <!-- Card 1 -->
+      <div class="bg-white rounded-lg shadow p-6">
+        <div class="text-green-500 text-4xl mb-4">&#128100;</div>
+        <h3 class="text-xl font-semibold mb-2">Beli Properti Aman & Mudah</h3>
+        <p class="text-gray-600 text-sm mb-4">situs properti terpercaya siap membantu menemukan hunian idaman Anda.</p>
+        <a href="#" class="text-green-500 hover:text-green-600 font-semibold">Cari Properti</a>
+      </div>
+  
+      <!-- Card 2 -->
+      <div class="bg-white rounded-lg shadow p-6">
+        <div class="text-green-500 text-4xl mb-4">&#128176;</div>
+        <h3 class="text-xl font-semibold mb-2">Jual Properti Cepat</h3>
+        <p class="text-gray-600 text-sm mb-4">Jual properti lebih mudah dan cepat dengan fitur dan layanan terbaik.</p>
+        <a href="#" class="text-green-500 hover:text-green-600 font-semibold">Jual Properti</a>
+      </div>
+  
+      <!-- Card 3 -->
+      <div class="bg-white rounded-lg shadow p-6">
+        <div class="text-green-500 text-4xl mb-4">&#127970;</div>
+        <h3 class="text-xl font-semibold mb-2">Mitra Properti Terbaik</h3>
+        <p class="text-gray-600 text-sm mb-4">Situs properti terbesar dan terpercaya yang telah melayani jutaan masyarakat Indonesia.</p>
+        <a href="#" class="text-green-500 hover:text-green-600 font-semibold">Pelajari Lebih Lanjut</a>
+      </div>
+  
+      <!-- Card 4 -->
+      <div class="bg-white rounded-lg shadow p-6">
+        <div class="text-green-500 text-4xl mb-4">&#128196;</div>
+        <h3 class="text-xl font-semibold mb-2">Info KPR Terlengkap</h3>
+        <p class="text-gray-600 text-sm mb-4">Dapatkan hunian terjangkau dan cari tahu biaya cicilan rumah atau properti lainnya lewat simulasi KPR di Rumah123.com.</p>
+        <a href="#" class="text-green-500 hover:text-green-600 font-semibold">Hitung KPR</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="bg-white py-12">
+    <div id="testi" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-semibold text-center text-gray-800">Testimonial</h2>
+      <div class="flex flex-wrap justify-center mt-8">
+  
+        <!-- Testimonial 1 -->
+        <div class="w-full sm:w-1/2 lg:w-1/3 px-4">
+          <div class="bg-gray-100 p-6 rounded-lg shadow-md text-center m-4">
+            <img class="w-16 h-16 rounded-full mx-auto" src="/public/GAMBAR3.jpg" alt="Danang Tri Wibowo">
+            <h3 class="text-lg font-semibold mt-4">Danang Tri Wibowo</h3>
+            <p class="text-gray-600">Agent</p>
+            <p class="text-gray-600 mt-2">Surya Agung telah sangat membantu dalam menghubungkan saya dengan pembeli serius, berkat layanan Listing Unggulan mereka. Platform ini tidak hanya meningkatkan visibilitas saya kepada pembeli potensial tetapi juga menyediakan wawasan berharga untuk analisis pasar properti saya.
+            </p>
+          </div>
+        </div>
+  
+        <!-- Testimonial 2 -->
+        <div class="w-full sm:w-1/2 lg:w-1/3 px-4">
+          <div class="bg-gray-100 p-6 rounded-lg shadow-md text-center m-4">
+            <img class="w-16 h-16 rounded-full mx-auto" src="/public/GAMBAR2.jpg" alt="Ananta Aji Wiguna">
+            <h3 class="text-lg font-semibold mt-4">Ananta Aji Wiguna</h3>
+            <p class="text-gray-600">Buyer</p>
+            <p class="text-gray-600 mt-2">Menemukan rumah impian saya sangat mudah dengan Surya Agung. Navigasi situs yang mudah dan daftar listing yang detail membuat pencarian saya menyenangkan dan efisien. Terima kasih kepada Surya Agung atas pengalaman yang lancar!.</p>
+          </div>
+        </div>
+  
+        <!-- Testimonial 3 -->
+        <div class="w-full sm:w-1/2 lg:w-1/3 px-4">
+          <div class="bg-gray-100 p-6 rounded-lg shadow-md text-center m-4">
+            <img class="w-16 h-16 rounded-full mx-auto" src="/public/GAMBAR4.jpg" alt="Adeline Puspa">
+            <h3 class="text-lg font-semibold mt-4">Adeline Puspa</h3>
+            <p class="text-gray-600">Agent</p>
+            <p class="text-gray-600 mt-2">Saya mendapatkan lebih banyak pembeli setelah mengiklankan properti di Surya Agung. Tampilan situs web Surya Agung membuat saya mudah mengelola promosi listing dengan tepat.</p>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-green-900 text-white py-10 mt-10">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div>
+          <h5 class="font-bold text-lg mb-4">Perusahaan</h5>
+          <ul class="space-y-2">
+            <li><a href="./index.html#jelajah" class="hover:text-green-200">Tentang Kami</a></li>
+            <li><a href="./index.html#testi" class="hover:text-green-200">Testimonial</a></li>
+            <li><a href="./Form.html" class="hover:text-green-200">Hubungi Kami</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-bold text-lg mb-4">Kategori Properti</h5>
+          <ul class="space-y-2">
+            <li><a href="./tabel.html#rumah-products" class="hover:text-green-200">Rumah</a></li>
+            <li><a href="./tabel.html#tanah-products" class="hover:text-green-200">Tanah</a></li>
+            <li><a href="./tabel.html#komersial-products" class="hover:text-green-200">Komersial</a></li>
+            <li><a href="./tabel.html#apartemen-products" class="hover:text-green-200">Apartemen</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-bold text-lg mb-4">Layanan</h5>
+          <ul class="space-y-2">
+            <li><a href="./tabel.html" class="hover:text-green-200">Lihat Property</a></li>
+            <li><a href="./Form.html" class="hover:text-green-200">Pasang Iklan Gratis</a></li>
+            <li><a href="./index.html#search" class="hover:text-green-200">Cari Properti</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-bold text-lg mb-4">Kontak</h5>
+          <ul class="space-y-2">
+            <li><a href="mailto:info@suryaagung.com" class="hover:text-green-200">info@suryaagung.com</a></li>
+            <li><a href="https://wa.me/6281234567890" class="hover:text-green-200">WhatsApp</a></li>
+            <li><a href="https://instagram.com" class="hover:text-green-200">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-8 pt-4 border-t border-green-800 text-center text-sm text-green-100">
+        <p>&copy; 2026 Surya Agung Real Estate. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
